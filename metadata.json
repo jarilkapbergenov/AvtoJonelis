@@ -1,0 +1,6 @@
+{
+  "name": "AvtoJonelis",
+  "description": "Nukus shahri jamoat transporti yo'nalishlarini qidirish va aqlli Gemini AI yordamchisiga ega shaffof (glassmorphism) dizaynli ilova.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
